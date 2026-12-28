@@ -92,6 +92,9 @@ def run(repo, cfg, apply):
         fix("actions need no commit SHA", f"{base}/actions/permissions", "PUT",
             {"enabled": actions["enabled"], "allowed_actions": actions["allowed_actions"], "sha_pinning_required": True})
 
+    if gh(f"{base}/contents/renovate.json", ok_missing=True) is None:
+        diffs.append("no renovate.json (add it with a pull request)")
+
     if cfg.get("rules", True):
         have = {r["name"]: r["id"] for r in gh(f"{base}/rulesets?includes_parents=false")}
         for want in rulesets(cfg):

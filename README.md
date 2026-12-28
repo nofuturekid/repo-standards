@@ -34,7 +34,8 @@ What a repository builds and tests stays its own business.
 
 ## Renovate
 
-`default.json` is the shared preset: Monday mornings, grouped, never merged automatically. In a repository:
+`default.json` is the shared preset: Monday mornings, grouped, never merged automatically. Every repository has a
+`renovate.json`, otherwise Renovate opens a pull request to ask for one:
 
 ```json
 { "extends": ["github>nofuturekid/repo-standards"] }
