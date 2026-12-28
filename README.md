@@ -40,7 +40,9 @@ What a repository builds and tests stays its own business.
 { "extends": ["github>nofuturekid/repo-standards"] }
 ```
 
-Automatic updates need the Renovate app for the account that owns the repository.
+Automatic updates need the Renovate app for the account that owns the repository. After installing it for all
+repositories, set the account to *Renovate Only* and *Scan and Alert* on <https://developer.mend.io>: the default
+*Scan Only* is silent and opens no pull requests.
 
 ## Decisions
 
