@@ -24,7 +24,8 @@ pull request with `git push origin <branch>:main`; GitHub then marks it as merge
 
 - One job named `required` that a pull request must pass. With several jobs it only collects their results.
 - Every action by commit SHA with the version as a comment, `ubuntu-26.04`, a time limit per job, the smallest permissions,
-  and a new push cancels the old run of a pull request.
+  and a new push cancels the old run of a pull request. Runs on `main` are never grouped:
+  GitHub keeps only one waiting run per group and drops the others, so a commit would stay untested.
 - A pull request that changes only documentation still reports `required`; never use `paths-ignore` on that workflow.
 - `claude-review.yml` refers to `main` of claude-workflows, not to a commit: the sign-in accepts only that. Renovate leaves it alone.
 - Reviews on request: [claude-workflows](https://github.com/nofuturekid/claude-workflows).
