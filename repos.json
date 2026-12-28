@@ -1,0 +1,23 @@
+{
+  "nofuturekid/bambu-studio-pkg": { "squash": true },
+  "nofuturekid/cabin": {},
+  "nofuturekid/claude-workflows": {},
+  "nofuturekid/fusion-export": {},
+  "nofuturekid/ha-aareon-crm": {},
+  "nofuturekid/ha-bambulab-signed": { "squash": true },
+  "nofuturekid/ha-blueprints": { "check": null },
+  "nofuturekid/media-inbox": {},
+  "nofuturekid/nofuturekid.github.io": { "check": null },
+  "nofuturekid/openlogi-pkg": { "squash": true },
+  "nofuturekid/repo-standards": {},
+  "nofuturekid/unifi-dns-sync": {},
+  "nofuturekid/unraid-templates": { "check": null },
+  "hellwand/.github": { "check": null },
+  "hellwand/8bitdo4linux": {},
+  "hellwand/hellwand.github.io": { "check": null },
+  "hellwand/nova": {},
+  "hellwand/obsbot4linux": {},
+  "hellwand/obsbot4linux-dux": { "rules": false, "why": "own rules: work on develop, main only follows releases" },
+  "hellwand/obsbot4linux-updater": {},
+  "hellwand/tasmofleet": {}
+}

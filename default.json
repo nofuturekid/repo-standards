@@ -1,0 +1,22 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Shared Renovate settings: weekly, grouped, never merged automatically",
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigests"],
+  "timezone": "Europe/Berlin",
+  "schedule": ["* 0-5 * * 1"],
+  "dependencyDashboard": true,
+  "automerge": false,
+  "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch", "digest", "pin", "pinDigest"],
+      "groupName": "github-actions minor and patch",
+      "groupSlug": "github-actions-minor-patch"
+    },
+    {
+      "description": "Major updates are never grouped: one pull request each",
+      "matchUpdateTypes": ["major"],
+      "groupName": null
+    }
+  ]
+}
